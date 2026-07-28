@@ -8,6 +8,7 @@ The dashboard provides a real-time overview of **stocks, cryptocurrencies, forex
 
 ## 📊 Dashboard Preview
 
+<img width="1774" height="814" alt="image" src="https://github.com/user-attachments/assets/b6cecd3c-9497-49b2-b827-3017361ad73b" />
 
 
 ---
