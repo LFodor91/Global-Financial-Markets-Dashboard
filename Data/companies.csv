@@ -1,0 +1,38 @@
+﻿Ticker,AssetName,AssetType,Sector,Industry,Country,Currency,Exchange,Website,LongName
+CL=F,Crude Oil Futures,Commodity,Energy,,,USD,,,Crude Oil Futures
+GC=F,Gold Futures,Commodity,Metals,,,USD,,,Gold Futures
+NG=F,Natural Gas Futures,Commodity,Energy,,,USD,,,Natural Gas Futures
+SI=F,Silver Futures,Commodity,Metals,,,USD,,,Silver Futures
+BTC-USD,Bitcoin,Crypto,Cryptocurrency,,,USD,,,Bitcoin
+ETH-USD,Ethereum,Crypto,Cryptocurrency,,,USD,,,Ethereum
+EURHUF=X,EUR/HUF,Forex,,,,HUF,,,EUR/HUF
+EURUSD=X,EUR/USD,Forex,,,,USD,,,EUR/USD
+GBPUSD=X,GBP/USD,Forex,,,,USD,,,GBP/USD
+USDHUF=X,USD/HUF,Forex,,,,HUF,,,USD/HUF
+USDJPY=X,USD/JPY,Forex,,,,JPY,,,USD/JPY
+^VIX,CBOE Volatility Index,Index,,,United States,USD,,,CBOE Volatility Index
+^GDAXI,DAX,Index,,,Germany,EUR,,,DAX
+^DJI,Dow Jones Industrial Average,Index,,,United States,USD,,,Dow Jones Industrial Average
+^IXIC,Nasdaq Composite,Index,,,United States,USD,,,Nasdaq Composite
+^N225,Nikkei 225,Index,,,Japan,JPY,,,Nikkei 225
+^GSPC,S&P 500,Index,,,United States,USD,,,S&P 500
+AMD,AMD,Stock,Technology,Semiconductors,United States,USD,NMS,https://www.amd.com,"Advanced Micro Devices, Inc."
+GOOGL,Alphabet,Stock,Communication Services,Internet Content & Information,United States,USD,NMS,https://abc.xyz,Alphabet Inc.
+AMZN,Amazon,Stock,Consumer Cyclical,Internet Retail,United States,USD,NMS,https://www.amazon.com,"Amazon.com, Inc."
+AAPL,Apple,Stock,Technology,Consumer Electronics,United States,USD,NMS,https://www.apple.com,Apple Inc.
+BA,Boeing,Stock,Industrials,Aerospace & Defense,United States,USD,NYQ,https://www.boeing.com,The Boeing Company
+CAT,Caterpillar,Stock,Industrials,Farm & Heavy Construction Machinery,United States,USD,NYQ,https://www.caterpillar.com,Caterpillar Inc.
+CVX,Chevron,Stock,Energy,Oil & Gas Integrated,United States,USD,NYQ,https://www.chevron.com,Chevron Corporation
+KO,Coca-Cola,Stock,Consumer Defensive,Beverages - Non-Alcoholic,United States,USD,NYQ,https://www.coca-colacompany.com,The Coca-Cola Company
+LLY,Eli Lilly,Stock,Healthcare,Drug Manufacturers - General,United States,USD,NYQ,https://www.lilly.com,Eli Lilly and Company
+XOM,Exxon Mobil,Stock,Energy,Oil & Gas Integrated,United States,USD,NYQ,https://corporate.exxonmobil.com,ExxonMobil Holdings Corporation
+JPM,JPMorgan Chase,Stock,Financial Services,Banks - Diversified,United States,USD,NYQ,https://www.jpmorganchase.com,JPMorgan Chase & Co.
+JNJ,Johnson & Johnson,Stock,Healthcare,Drug Manufacturers - General,United States,USD,NYQ,https://www.jnj.com,Johnson & Johnson
+META,Meta Platforms,Stock,Communication Services,Internet Content & Information,United States,USD,NMS,https://www.meta.com,"Meta Platforms, Inc."
+MSFT,Microsoft,Stock,Technology,Software - Infrastructure,United States,USD,NMS,https://www.microsoft.com,Microsoft Corporation
+NVDA,NVIDIA,Stock,Technology,Semiconductors,United States,USD,NMS,https://www.nvidia.com,NVIDIA Corporation
+NFLX,Netflix,Stock,Communication Services,Entertainment,United States,USD,NMS,https://www.netflix.com,"Netflix, Inc."
+NEE,NextEra Energy,Stock,Utilities,Utilities - Regulated Electric,United States,USD,NYQ,https://www.nexteraenergy.com,"NextEra Energy, Inc."
+TSLA,Tesla,Stock,Consumer Cyclical,Auto Manufacturers,United States,USD,NMS,https://www.tesla.com,"Tesla, Inc."
+V,Visa,Stock,Financial Services,Credit Services,United States,USD,NYQ,https://www.visa.com,Visa Inc.
+WMT,Walmart,Stock,Consumer Defensive,Discount Stores,United States,USD,NMS,https://www.stock.walmart.com,Walmart Inc.
